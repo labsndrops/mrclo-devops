@@ -1,20 +1,24 @@
+> [!NOTE]
+> **Profile Moved:** `@mrclo-devops` was renamed to **[@labsndrops](https://github.com/labsndrops)** (software studio), and Marcelo's personal engineering profile now lives at **[@lmrclo](https://github.com/lmrclo)**.
+
 # Hi there, I'm Marcelo Poblete 👋
 ### Senior Integration Engineer | DevOps, SRE & Cloud Systems
 
-[![Website](https://img.shields.io/badge/Website-mrclo.dev-2563eb?style=for-the-badge&logo=google-chrome&logoColor=white)](https://mrclo.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/marcelopoblette)
-[![Email](https://img.shields.io/badge/Email-hello@mrclo.dev-10b981?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hello@mrclo.dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-labsndrops.dev-2563eb?style=for-the-badge&logo=google-chrome&logoColor=white)](https://labsndrops.dev/profile/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lmrclo/)
+[![Email](https://img.shields.io/badge/Email-hello@labsndrops.dev-10b981?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hello@labsndrops.dev)
+[![Labs & Drops](https://img.shields.io/badge/Studio-Labs%20%26%20Drops-0f172a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/labsndrops)
 
 ---
 
 ### 🛡️ About Me & Engineering Philosophy
 
-I am a **Senior Integration & DevOps Engineer** specializing in distributed systems reliability, incident response, API architectures, and cloud-native automation. My core focus is bridging the gap between business operations and high-availability infrastructure:
+I am a **Senior Integration & DevOps Engineer** based in Chile, specializing in distributed systems reliability, incident response, API architectures, and cloud-native automation:
 
-- 🔒 **Secure by Default:** Zero-trust principles, signed SSH/GPG commits, automated secrets prevention, and hardened container configurations.
-- ⚡ **Production Support & SRE:** High-severity incident triage, Linux systems troubleshooting, API diagnostics, and systematic root-cause mitigation.
-- 🐳 **Cloud-Native & Containers:** Docker, Kubernetes (K3s/k3d), GitOps workflows, and resilient CI/CD pipelines.
-- 🔁 **Resilient Automations:** Self-hosted workflow orchestration (n8n), microservices integration, and multi-vendor hybrid AI pipelines.
+- 🔒 **Secure by Default:** Zero-trust principles, SSH-signed commits, automated secret scanning (`gitleaks` + GitHub Push Protection), and branch-protected PR workflows.
+- ⚡ **Production Support & SRE:** High-severity incident triage, Linux systems troubleshooting, database diagnostics (MongoDB / SQL), and root-cause mitigation.
+- 🐳 **Cloud-Native & Containers:** Docker, Kubernetes, Terraform, GitHub Actions (SHA-pinned CI/CD), and hardened Linux environments.
+- 🔁 **Resilient Automations:** Self-hosted workflow orchestration (n8n), payment/API integrations, and deterministic security tooling.
 
 ---
 
@@ -24,20 +28,21 @@ I am a **Senior Integration & DevOps Engineer** specializing in distributed syst
 +------------------+-------------------------------------------------------------+
 | Domain           | Technologies & Tools                                        |
 +------------------+-------------------------------------------------------------+
-| Cloud & DevOps   | Docker, Kubernetes, GitHub Actions, Linux (Ubuntu/Debian)   |
-| Databases & Data | MongoDB, PostgreSQL, SQL, Data Pipelines                    |
-| Architecture     | REST APIs, Microservices, Event-Driven, n8n Orchestration  |
+| Cloud & DevOps   | Docker, Kubernetes, Terraform, GitHub Actions, Linux        |
+| Databases & Data | MongoDB, PostgreSQL, SQL, Cloudflare D1, Data Pipelines     |
+| Architecture     | REST APIs, Microservices, Event-Driven, n8n Orchestration   |
 | Reliability      | Incident Response, Observability, Production Debugging      |
-| Security         | DevSecOps, SSH/GPG Signed Commits, Secret Hygiene           |
+| Security         | DevSecOps, SSH Signed Commits, Secret Hygiene, PBKDF2       |
 +------------------+-------------------------------------------------------------+
 ```
 
 ---
 
-### 🔬 Featured Technical Labs
+### 🔬 Featured Open-Source Labs & Tools
 
-* 🚨 [**mongodb-bash-incident-lab**](https://github.com/mrclo-devops/mongodb-bash-incident-lab): Practical SRE incident triage and automated recovery lab for mission-critical MongoDB workloads on Linux.
-* 🌐 [**mrclo-devops.github.io**](https://github.com/mrclo-devops/mrclo-devops.github.io): Official source of [mrclo.dev](https://mrclo.dev) — Integration Engineering, APIs, Cloud & Incident Response.
+* 🔐 [**generador-claves-hash**](https://github.com/lmrclo/generador-claves-hash): Local, deterministic password creator (*Claves con palabras*) powered by PBKDF2-HMAC-SHA-256 (100,000 iterations), 4,096-word Spanish dictionary (12 bits/word), uniform rejection sampling, Node.js CLI, Linux Mint desktop integration, and 14 automated tests. ([Live Demo](https://labsndrops.dev/open-drops/))
+* 🚨 [**mongodb-bash-incident-lab**](https://github.com/lmrclo/mongodb-bash-incident-lab): Practical SRE incident triage, diagnostics, and automated recovery lab for mission-critical MongoDB workloads on Linux (with Bash playbooks, cheatsheet, and Gitleaks CI).
+* 💳 [**clPmPython**](https://github.com/lmrclo/clPmPython) / [**clSdkPmNodeJs**](https://github.com/lmrclo/clSdkPmNodeJs) / [**clSdkPmPHP**](https://github.com/lmrclo/clSdkPmPHP): Chilean payment method integration examples across Python, Node.js, and PHP.
 
 ---
 
@@ -45,9 +50,9 @@ I am a **Senior Integration & DevOps Engineer** specializing in distributed syst
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mrclo-devops/mrclo-devops/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mrclo-devops/mrclo-devops/output/github-contribution-grid-snake.svg">
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/mrclo-devops/mrclo-devops/output/github-contribution-grid-snake-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lmrclo/lmrclo/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lmrclo/lmrclo/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/lmrclo/lmrclo/output/github-contribution-grid-snake-dark.svg" width="100%">
   </picture>
 </div>
 
